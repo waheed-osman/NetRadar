@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مدير الراوتر</string>
+    <string name="title_activity_main">مدير الراوتر</string>
+    <string name="package_name">com.netradar.routermanager</string>
+    <string name="custom_url_scheme">com.netradar.routermanager</string>
+</resources>

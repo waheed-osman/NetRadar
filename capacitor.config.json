@@ -1,0 +1,12 @@
+{
+  "appId": "com.netradar.routermanager",
+  "appName": "مدير الراوتر",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
