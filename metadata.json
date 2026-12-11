@@ -1,0 +1,6 @@
+{
+  "name": "مدير الراوتر",
+  "description": "تطبيق مجاني بدون إعلانات للتحكم في راوتر البيت من الموبايل وإدارة شبكة الواي فاي والأجهزة المتصلة لراوترات WE وVodafone وOrange وEtisalat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,25 @@
-<div align="center">
+# مدير الراوتر
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+تطبيق ويب مجاني بالكامل وبدون إعلانات للتحكم في راوتر البيت وإدارة شبكة الواي فاي من الموبايل باللغة العربية، بدون تسجيل حساب أو إدخال بيانات شخصية.
 
-  <h1>Built with AI Studio</h2>
+## المميزات
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- معرفة جميع الأجهزة المتصلة بالراوتر.
+- حظر أي جهاز غريب بضغطة واحدة أو عبر عنوان MAC.
+- تغيير اسم شبكة الواي فاي وكلمة المرور مع توليد رمز QR للاتصال السريع.
+- إخفاء شبكة الواي فاي وإظهارها.
+- دعم راوترات WE وVodafone وOrange وEtisalat مع أداة الدخول التلقائي لإعدادات الراوتر.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## النشر التلقائي على GitHub Pages
 
-</div>
+1. ارفع المشروع إلى مستودع على حسابك في GitHub (أو صدّره مباشرة من شريط AI Studio).
+2. من إعدادات المستودع افتح **Settings → Pages**.
+3. اختر **Source: GitHub Actions**.
+4. سيعمل ملف `.github/workflows/deploy.yml` تلقائيًا لبناء التطبيق ونشره.
+
+## التشغيل محليًا
+
+```bash
+npm install
+npm run dev
+```
